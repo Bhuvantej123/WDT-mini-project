@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                </div>
+                <div>
+                    <h2>Library</h2>
+                    <p class="subtitle">Management</p>
+                </div>
+            </div>
+        </div>
+
+        <nav class="nav">
+            <ul>
+                <li><a href="#dashboard" class="nav-link active" data-page="dashboard">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                    <span>Dashboard</span>
+                </a></li>
+                <li><a href="#books" class="nav-link" data-page="books">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    <span>Book Catalog</span>
+                </a></li>
+                <li><a href="#members" class="nav-link" data-page="members">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    <span>Members</span>
+                </a></li>
+                <li><a href="#transactions" class="nav-link" data-page="transactions">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="17 1 21 5 17 9"></polyline>
+                        <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                        <polyline points="7 23 3 19 7 15"></polyline>
+                        <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+                    </svg>
+                    <span>Transactions</span>
+                </a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>© 2025 College Library</p>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Dashboard Page -->
+        <div id="dashboard-page" class="page active">
+            <div class="page-header">
+                <h1>Dashboard</h1>
+                <p class="page-subtitle">Welcome to the Library Management System</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon blue">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="stat-label">Total Books</p>
+                    <h2 class="stat-value">2,847</h2>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon green">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="stat-label">Registered Members</p>
+                    <h2 class="stat-value">1,234</h2>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon purple">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                <polyline points="10 2 10 10 13 7 16 10 16 2"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="stat-label">Books Currently Issued</p>
+                    <h2 class="stat-value">456</h2>
+                </div>
+
+                <div class="stat-card highlight">
+                    <div class="stat-header">
+                        <div class="stat-icon amber">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="12" y1="8" x2="12" y2="12"></line>
+                                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="stat-label">Overdue Books</p>
+                    <h2 class="stat-value">23</h2>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Quick Actions</h3>
+                <div class="quick-actions">
+                    <button class="btn btn-primary" onclick="navigateTo('transactions')">Issue a Book</button>
+                    <button class="btn btn-secondary" onclick="navigateTo('transactions')">Return a Book</button>
+                    <button class="btn btn-secondary" onclick="navigateTo('books')">Add New Book</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Recent Activity</h3>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-dot"></div>
+                        <div class="activity-content">
+                            <p class="activity-title">Book Issued</p>
+                            <p class="activity-detail">"The Great Gatsby" issued to John Doe</p>
+                        </div>
+                        <p class="activity-time">2 hours ago</p>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-dot"></div>
+                        <div class="activity-content">
+                            <p class="activity-title">Book Returned</p>
+                            <p class="activity-detail">"1984" returned by Jane Smith</p>
+                        </div>
+                        <p class="activity-time">4 hours ago</p>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-dot"></div>
+                        <div class="activity-content">
+                            <p class="activity-title">New Member</p>
+                            <p class="activity-detail">Michael Johnson registered as a new member</p>
+                        </div>
+                        <p class="activity-time">6 hours ago</p>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-dot"></div>
+                        <div class="activity-content">
+                            <p class="activity-title">Book Added</p>
+                            <p class="activity-detail">"Clean Code" added to the catalog</p>
+                        </div>
+                        <p class="activity-time">1 day ago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Books Page -->
+        <div id="books-page" class="page">
+            <div class="page-header-with-action">
+                <div>
+                    <h1>Book Catalog</h1>
+                    <p class="page-subtitle">Manage your library's book collection</p>
+                </div>
+                <button class="btn btn-primary" onclick="openBookModal()">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    Add New Book
+                </button>
+            </div>
+
+            <div class="card search-card">
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                    <input type="text" id="book-search" placeholder="Search by title, author, ISBN, or category..." oninput="filterBooks()">
+                </div>
+            </div>
+
+            <div class="card table-card">
+                <div class="table-container">
+                    <table id="books-table">
+                        <thead>
+                            <tr>
+                                <th>Title</th>
+                                <th>Author</th>
+                                <th>ISBN</th>
+                                <th>Category</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="books-tbody"></tbody>
+                    </table>
+                </div>
+                <div id="books-empty" class="empty-state" style="display: none;">
+                    <p>No books found matching your search.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Members Page -->
+        <div id="members-page" class="page">
+            <div class="page-header-with-action">
+                <div>
+                    <h1>Library Members</h1>
+                    <p class="page-subtitle">Manage student and faculty accounts</p>
+                </div>
+                <button class="btn btn-primary" onclick="openMemberModal()">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    Add New Member
+                </button>
+            </div>
+
+            <div class="card search-card">
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                    <input type="text" id="member-search" placeholder="Search by name, member ID, or email..." oninput="filterMembers()">
+                </div>
+            </div>
+
+            <div class="card table-card">
+                <div class="table-container">
+                    <table id="members-table">
+                        <thead>
+                            <tr>
+                                <th>Member ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Books Held</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="members-tbody"></tbody>
+                    </table>
+                </div>
+                <div id="members-empty" class="empty-state" style="display: none;">
+                    <p>No members found matching your search.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Transactions Page -->
+        <div id="transactions-page" class="page">
+            <div class="page-header">
+                <h1>Transaction Management</h1>
+                <p class="page-subtitle">Issue and return books</p>
+            </div>
+
+            <div class="transaction-grid">
+                <div class="card">
+                    <div class="transaction-header">
+                        <div class="stat-icon green">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                <polyline points="10 2 10 10 13 7 16 10 16 2"></polyline>
+                            </svg>
+                        </div>
+                        <h2>Issue Book</h2>
+                    </div>
+
+                    <form id="issue-form" onsubmit="handleIssueBook(event)">
+                        <div class="form-group">
+                            <label>Member ID <span class="required">*</span></label>
+                            <input type="text" id="issue-member-id" placeholder="Enter member ID (e.g., STU-2024-001)" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Book ISBN <span class="required">*</span></label>
+                            <input type="text" id="issue-book-isbn" placeholder="Enter book ISBN (e.g., 978-0-7432-7356-5)" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Issue Book</button>
+                        <div id="issue-message" class="message" style="display: none;"></div>
+                    </form>
+
+                    <div class="recent-section">
+                        <h3>Recent Issues</h3>
+                        <div class="recent-list">
+                            <div class="recent-item">
+                                <div class="recent-dot green"></div>
+                                <div class="recent-content">
+                                    <p class="recent-title">The Great Gatsby</p>
+                                    <p class="recent-detail">John Doe (STU-2024-001)</p>
+                                </div>
+                                <p class="recent-time">2 hours ago</p>
+                            </div>
+                            <div class="recent-item">
+                                <div class="recent-dot green"></div>
+                                <div class="recent-content">
+                                    <p class="recent-title">Clean Code</p>
+                                    <p class="recent-detail">Jane Smith (STU-2024-002)</p>
+                                </div>
+                                <p class="recent-time">5 hours ago</p>
+                            </div>
+                            <div class="recent-item">
+                                <div class="recent-dot green"></div>
+                                <div class="recent-content">
+                                    <p class="recent-title">1984</p>
+                                    <p class="recent-detail">Dr. Sarah Williams (FAC-2024-001)</p>
+                                </div>
+                                <p class="recent-time">1 day ago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="transaction-header">
+                        <div class="stat-icon blue">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                <path d="M12 7v6"></path>
+                                <path d="M9 10l3 3 3-3"></path>
+                            </svg>
+                        </div>
+                        <h2>Return Book</h2>
+                    </div>
+
+                    <form id="return-form" onsubmit="handleReturnBook(event)">
+                        <div class="form-group">
+                            <label>Book ISBN <span class="required">*</span></label>
+                            <input type="text" id="return-book-isbn" placeholder="Enter book ISBN (e.g., 978-0-7432-7356-5)" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Return Book</button>
+                        <div id="return-message" class="message" style="display: none;"></div>
+                    </form>
+
+                    <div class="recent-section">
+                        <h3>Recent Returns</h3>
+                        <div class="recent-list">
+                            <div class="recent-item">
+                                <div class="recent-dot blue"></div>
+                                <div class="recent-content">
+                                    <p class="recent-title">Pride and Prejudice</p>
+                                    <p class="recent-detail">Emily Brown (STU-2024-004)</p>
+                                </div>
+                                <p class="recent-time">1 hour ago</p>
+                            </div>
+                            <div class="recent-item">
+                                <div class="recent-dot blue"></div>
+                                <div class="recent-content">
+                                    <p class="recent-title">Introduction to Algorithms</p>
+                                    <p class="recent-detail">Michael Johnson (STU-2024-003)</p>
+                                </div>
+                                <p class="recent-time">3 hours ago</p>
+                            </div>
+                            <div class="recent-item">
+                                <div class="recent-dot blue"></div>
+                                <div class="recent-content">
+                                    <p class="recent-title">The Catcher in the Rye</p>
+                                    <p class="recent-detail">Prof. David Lee (FAC-2024-002)</p>
+                                </div>
+                                <p class="recent-time">6 hours ago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Today's Transactions</h2>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Type</th>
+                                <th>Book</th>
+                                <th>Member</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>14:30</td>
+                                <td><span class="badge badge-green">Issue</span></td>
+                                <td>The Great Gatsby</td>
+                                <td>John Doe</td>
+                                <td><span class="badge badge-green">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>13:15</td>
+                                <td><span class="badge badge-blue">Return</span></td>
+                                <td>Pride and Prejudice</td>
+                                <td>Emily Brown</td>
+                                <td><span class="badge badge-green">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>11:45</td>
+                                <td><span class="badge badge-green">Issue</span></td>
+                                <td>Clean Code</td>
+                                <td>Jane Smith</td>
+                                <td><span class="badge badge-green">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>10:20</td>
+                                <td><span class="badge badge-blue">Return</span></td>
+                                <td>Introduction to Algorithms</td>
+                                <td>Michael Johnson</td>
+                                <td><span class="badge badge-green">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>09:00</td>
+                                <td><span class="badge badge-green">Issue</span></td>
+                                <td>1984</td>
+                                <td>Dr. Sarah Williams</td>
+                                <td><span class="badge badge-green">Completed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Book Modal -->
+    <div id="book-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="book-modal-title">Add New Book</h2>
+                <button class="modal-close" onclick="closeBookModal()">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <form id="book-form" onsubmit="handleBookSubmit(event)">
+                <div class="form-group">
+                    <label>Title <span class="required">*</span></label>
+                    <input type="text" id="book-title" placeholder="Enter book title" required>
+                </div>
+                <div class="form-group">
+                    <label>Author <span class="required">*</span></label>
+                    <input type="text" id="book-author" placeholder="Enter author name" required>
+                </div>
+                <div class="form-group">
+                    <label>ISBN <span class="required">*</span></label>
+                    <input type="text" id="book-isbn" placeholder="Enter ISBN (e.g., 978-0-7432-7356-5)" required>
+                </div>
+                <div class="form-group">
+                    <label>Category <span class="required">*</span></label>
+                    <select id="book-category" required>
+                        <option value="">Select a category</option>
+                        <option value="Fiction">Fiction</option>
+                        <option value="Non-Fiction">Non-Fiction</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Physics">Physics</option>
+                        <option value="Chemistry">Chemistry</option>
+                        <option value="Biology">Biology</option>
+                        <option value="History">History</option>
+                        <option value="Literature">Literature</option>
+                        <option value="Philosophy">Philosophy</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Status <span class="required">*</span></label>
+                    <select id="book-status" required>
+                        <option value="Available">Available</option>
+                        <option value="Issued">Issued</option>
+                        <option value="Lost">Lost</option>
+                    </select>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" onclick="closeBookModal()">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Member Modal -->
+    <div id="member-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="member-modal-title">Add New Member</h2>
+                <button class="modal-close" onclick="closeMemberModal()">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <form id="member-form" onsubmit="handleMemberSubmit(event)">
+                <div class="form-group">
+                    <label>Name <span class="required">*</span></label>
+                    <input type="text" id="member-name" placeholder="Enter full name" required>
+                </div>
+                <div class="form-group" id="member-id-group" style="display: none;">
+                    <label>Member ID</label>
+                    <input type="text" id="member-id" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Email <span class="required">*</span></label>
+                    <input type="email" id="member-email" placeholder="Enter email address" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number <span class="required">*</span></label>
+                    <input type="tel" id="member-phone" placeholder="Enter phone number" required>
+                </div>
+                <div class="form-group">
+                    <label>Membership Type <span class="required">*</span></label>
+                    <select id="member-type" required>
+                        <option value="Student">Student</option>
+                        <option value="Faculty">Faculty</option>
+                    </select>
+                </div>
+                <div class="form-group" id="member-books-group" style="display: none;">
+                    <label>Books Held</label>
+                    <input type="number" id="member-books" readonly>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" onclick="closeMemberModal()">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
